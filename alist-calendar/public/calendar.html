@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Shared showtimes</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Shared showtimes</h1>
+        <p class="muted">AMC A-List tickets from the group</p>
+      </div>
+      <form method="post" action="/logout">
+        <button type="submit" class="secondary">Sign out</button>
+      </form>
+    </header>
+
+    <main class="container">
+      <section id="status" class="status muted">Loading…</section>
+      <section id="events" class="events"></section>
+    </main>
+
+    <script src="/calendar.js"></script>
+  </body>
+</html>

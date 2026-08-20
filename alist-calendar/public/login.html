@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Sign in</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="card">
+      <h1>Shared showtimes</h1>
+      <p class="muted">Enter the shared password to view the calendar.</p>
+      <form method="post" action="/login">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required />
+        <button type="submit">View calendar</button>
+      </form>
+      <p id="error" class="error hidden">Wrong password. Try again.</p>
+    </main>
+    <script>
+      if (new URLSearchParams(window.location.search).get('error')) {
+        document.getElementById('error').classList.remove('hidden');
+      }
+    </script>
+  </body>
+</html>
